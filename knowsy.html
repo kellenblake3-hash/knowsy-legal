@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowsy: Daily Briefs - Stay in the know</title>
+<meta name="description" content="Knowsy turns any topic into a short audio briefing, ready when you are. Stay in the know. Your news, your way.">
+<style>
+:root{color-scheme:dark;--bg:#0E0E10;--card:#18181C;--border:#33333A;--text:#F5F5F7;--muted:#A0A0A6;--coral:#FF5F6D;--peach:#FFB36B;--orange:#FF9A3C;--btn1:#FF4F62;--btn2:#EE6A45}
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;margin:0;color:var(--text);background:var(--bg);-webkit-text-size-adjust:100%}
+.wrap{max-width:52rem;margin:0 auto;padding:1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:.95rem}nav a{color:var(--muted);text-decoration:none;margin-left:1rem}nav strong{font-size:1.15rem}
+.hero{text-align:center;padding:4.5rem 0 3rem;position:relative}
+.orb{width:9rem;height:9rem;margin:0 auto 2rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFD7A8 0%,var(--peach) 25%,var(--orange) 50%,var(--coral) 75%,#B8324A 100%);box-shadow:0 0 80px rgba(255,95,109,.45),0 0 160px rgba(255,154,60,.25)}
+h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;margin:0 0 .75rem;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--coral),var(--peach));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:1.25rem;color:var(--muted);max-width:32rem;margin:0 auto 2rem}
+.cta{display:inline-block;padding:.95rem 1.75rem;border-radius:999px;background:linear-gradient(90deg,var(--btn1),var(--btn2));color:#fff;font-weight:600;text-decoration:none;font-size:1.05rem}
+a.cta[href$="idAPP_STORE_ID"]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin:2rem 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.25rem}
+.card h3{margin:0 0 .35rem;font-size:1.1rem}.card p{margin:0;color:var(--muted)}
+h2{font-size:1.6rem;text-align:center;margin:3.5rem 0 .5rem}
+p.center{text-align:center;color:var(--muted);max-width:34rem;margin:0 auto}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;margin:1.5rem 0}
+.plan{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.25rem;text-align:center}
+.plan.hi{border-color:var(--coral)}.plan b{display:block;font-size:2rem;margin:.25rem 0}.plan small{color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);text-align:center;margin-top:3rem}
+footer{border-top:1px solid var(--border);margin-top:3rem;padding:1.5rem 0;font-size:.85rem;color:var(--muted);text-align:center}footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><strong>Knowsy</strong><span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span></nav>
+<section class="hero">
+<div class="orb" aria-hidden="true"></div>
+<h1>Stay in the <span>know.</span></h1>
+<p class="sub">Your news, your way. Tell Knowsy what you care about and get a short audio briefing, ready when you are.</p>
+<!-- OWNER: before publishing, replace APP_STORE_ID with the numeric Apple ID from App Store Connect → App Information. -->
+<a class="cta" href="https://apps.apple.com/app/idAPP_STORE_ID">Get Knowsy on the App Store</a>
+</section>
+
+<div class="grid">
+<div class="card"><h3>Any topic</h3><p>Your team, your industry, your city, a hobby. Describe it in your own words and Knowsy plans the brief with you.</p></div>
+<div class="card"><h3>Ready on your schedule</h3><p>Pick a time and Knowsy researches, writes and voices your briefing, with a ping when it's ready.</p></div>
+<div class="card"><h3>Hear it now</h3><p>Want it right away? Tap Hear it now and the first story starts in seconds.</p></div>
+<div class="card"><h3>Sources you can check</h3><p>Every briefing comes from real news sources and lists them, with the transcript to read along.</p></div>
+<div class="card"><h3>Presets for free</h3><p>Follow ready-made briefs for top news, sports, tech and more. Presets are always unlimited.</p></div>
+<div class="card"><h3>Built for listening</h3><p>Lock screen controls, chapters, skip and replay, offline downloads and playlists for your commute.</p></div>
+</div>
+
+<h2>Simple plans</h2>
+<p class="center">Only briefings from briefs you make count. Presets, replays and planning are free. <a href="support.html#counted" style="color:var(--peach)">How briefings are counted</a></p>
+<div class="plans">
+<div class="plan"><small>Free</small><b>5</b><small>personal briefings a month</small></div>
+<div class="plan hi"><small>Plus</small><b>40</b><small>a month: one daily brief plus extras</small></div>
+<div class="plan"><small>Pro</small><b>90</b><small>a month: about three daily briefs</small></div>
+</div>
+<p class="center">Need more? Top up with 10 or 30 extra briefings that never expire.</p>
+
+<p class="note">Knowsy briefings are AI-generated summaries of news sources and may contain errors. Voices are synthetic.</p>
+<footer>Knowsy: Daily Briefs &middot; 4926 Creative Collect &middot; <a href="mailto:creativecollect4926@outlook.com">creativecollect4926@outlook.com</a> &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></footer>
+</div>
+</body>
+</html>
